@@ -42,5 +42,9 @@ only.
 
 ## Generated files
 
-`.github/workflows/ci.yaml` is generated from `dx/ci-templates/` by `dx ci sync`; never edit it
-here. Required checks: `CI Required`, `PR Title`, `Decision Citations`.
+dx writes `AGENTS.md`, `CLAUDE.md`, `.claude/`, `.github/actions/refresh-pr/`,
+`.github/actions/report-scan-failure/`, and the workflows `audit.yaml`, `ci.yaml`,
+`pr-citations.yaml`, `refresh-pr.yaml`, `release.yaml`, `sync-branches.yaml` and
+`tag-on-release.yaml`: change the template in `qualithm/dx` and sync, never the copy here.
+
+Required checks: `CI Required`, `PR Title`, `Decision Citations`.
