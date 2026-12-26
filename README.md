@@ -107,4 +107,6 @@ Go 1.26+.
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for upstream attribution.
+AGPL-3.0-only, as Loki's parser is. See [LICENSE](LICENSE), and [NOTICE](NOTICE) for what came from
+where. Software that imports this module and is passed on, or served over a network, has to meet the
+AGPL's terms too.
