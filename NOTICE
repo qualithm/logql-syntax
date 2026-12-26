@@ -7,8 +7,11 @@ This module is a partial fork of the LogQL parser packages from Grafana Loki:
   and trimmed extracts of `pkg/logqlmodel`, `pkg/util`, and
   `pkg/util/constants`.
 
-The original Loki source is Copyright Grafana Labs and licensed under the
-Apache License, Version 2.0. See `LICENSE` for the full license text.
+The original Loki source is Copyright Grafana Labs. Loki licenses `pkg/logql`
+under the GNU Affero General Public License, version 3 (AGPL-3.0-only), and
+`pkg/logqlmodel` and `pkg/util` under the Apache License, Version 2.0, as its
+`LICENSING.md` says. This module as a whole is under AGPL-3.0-only. See
+`LICENSE` for the full license text.
 
 This fork exists to provide a LogQL parser without inheriting Loki's
 runtime/distribution dependencies (`grafana/dskit`, `etcd`, `jaeger`, etc.).
@@ -17,4 +20,4 @@ with import paths rewritten and unused transitive dependencies removed.
 `logqlmodel/` is a trimmed reimplementation of the Loki package by the same
 name; the `Result` and `Streams` types are intentionally omitted.
 
-Modifications by Qualithm to this fork are also released under Apache 2.0.
+Modifications by Qualithm to this fork are released under AGPL-3.0-only too.
