@@ -35,7 +35,7 @@ only.
   string it's given. A sentinel that mirrors upstream keeps upstream's exact text.
 - Tests sit next to the code: table-driven with `t.Run`, plus the fuzz (and, where present,
   property) tests at the root. A behaviour change carries tests that cover its new lines
-  (`dx coverage patch` checks them).
+  (`dx coverage patch` checks them). Update the README and docs text the change makes wrong.
 - Run `go mod tidy` after a dependency change and commit `go.sum`. No `replace` directives.
 - A hand-stripped generated file (`tempopb/tempo.pb.go`) takes only the strip its sync note
   describes: no doc comments, rewording or reformatting, so the next re-strip stays a clean diff.
