@@ -6,7 +6,7 @@ import (
 
 	"github.com/prometheus/prometheus/model/labels"
 
-	"github.com/qualithm/logql-syntax/logqlmodel"
+	"github.com/qualithm/log-query-syntax/logqlmodel"
 )
 
 const MaxInternedStrings = 1024

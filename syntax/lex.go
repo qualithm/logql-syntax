@@ -11,7 +11,7 @@ import (
 	"github.com/prometheus/common/model"
 	"github.com/prometheus/prometheus/util/strutil"
 
-	"github.com/qualithm/logql-syntax/logqlmodel"
+	"github.com/qualithm/log-query-syntax/logqlmodel"
 )
 
 var tokens = map[string]int{

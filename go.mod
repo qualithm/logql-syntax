@@ -1,4 +1,4 @@
-module github.com/qualithm/logql-syntax
+module github.com/qualithm/log-query-syntax
 
 go 1.26.9
 

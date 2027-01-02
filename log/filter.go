@@ -11,8 +11,8 @@ import (
 
 	"github.com/prometheus/prometheus/model/labels"
 
-	"github.com/qualithm/logql-syntax/log/pattern"
-	"github.com/qualithm/logql-syntax/internal/util"
+	"github.com/qualithm/log-query-syntax/internal/util"
+	"github.com/qualithm/log-query-syntax/log/pattern"
 )
 
 // LineMatchType is an enum for line matching types.
