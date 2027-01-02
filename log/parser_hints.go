@@ -3,7 +3,7 @@ package log
 import (
 	"strings"
 
-	"github.com/qualithm/logql-syntax/logqlmodel"
+	"github.com/qualithm/log-query-syntax/logqlmodel"
 )
 
 func NoParserHints() ParserHint {

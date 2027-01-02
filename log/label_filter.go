@@ -10,7 +10,7 @@ import (
 	"github.com/dustin/go-humanize"
 	"github.com/prometheus/prometheus/model/labels"
 
-	"github.com/qualithm/logql-syntax/logqlmodel"
+	"github.com/qualithm/log-query-syntax/logqlmodel"
 )
 
 var (

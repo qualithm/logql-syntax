@@ -257,11 +257,11 @@ jobs:
       - name: Enforce first-party coverage threshold
         run: |
           head -n1 coverage.out > coverage.firstparty.out
-          if [ "^github.com/qualithm/logql-syntax/logqlmodel/" = "NONE" ]; then
+          if [ "^github.com/qualithm/log-query-syntax/logqlmodel/" = "NONE" ]; then
             echo "no first-party code in this repo; skipping first-party coverage gate"
             exit 0
           fi
-          grep -E '^github.com/qualithm/logql-syntax/logqlmodel/' coverage.out \
+          grep -E '^github.com/qualithm/log-query-syntax/logqlmodel/' coverage.out \
             | grep -v '\.y\.go:' >> coverage.firstparty.out || true
           pct=$(go tool cover -func=coverage.firstparty.out | awk '/^total:/ {gsub("%","",$3); print $3}')
           echo "First-party coverage: ${pct}%"
@@ -269,7 +269,7 @@ jobs:
       - name: Split coverage into upstream profile
         run: |
           head -n1 coverage.out > coverage.upstream.out
-          grep -E '^github.com/qualithm/logql-syntax/(syntax|log|internal)/' coverage.out \
+          grep -E '^github.com/qualithm/log-query-syntax/(syntax|log|internal)/' coverage.out \
             | grep -v '\.y\.go:' >> coverage.upstream.out || true
       # A reused push to main uploads this report instead of re-running the
       # tests, so record it under the tree it covers (qualithm/pm#3012).

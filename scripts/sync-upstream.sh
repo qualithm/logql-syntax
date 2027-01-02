@@ -28,7 +28,7 @@
 set -euo pipefail
 
 LOKI_VERSION="${1:-v3.7.2}"
-MODULE_PATH="github.com/qualithm/logql-syntax"
+MODULE_PATH="github.com/qualithm/log-query-syntax"
 
 repo_root="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$repo_root"

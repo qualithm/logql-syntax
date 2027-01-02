@@ -4,7 +4,7 @@ package syntax
 import __yyfmt__ "fmt"
 
 import (
-	"github.com/qualithm/logql-syntax/log"
+	"github.com/qualithm/log-query-syntax/log"
 	"github.com/prometheus/prometheus/model/labels"
 	"time"
 )

@@ -6,7 +6,7 @@ import (
 	"github.com/prometheus/prometheus/model/labels"
 	"github.com/stretchr/testify/require"
 
-	"github.com/qualithm/logql-syntax/log"
+	"github.com/qualithm/log-query-syntax/log"
 )
 
 // AssertExpressions function removes FastRegexMatchers from all Regexp matchers to allow simple objects comparison.

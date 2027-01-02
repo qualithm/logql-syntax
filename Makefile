@@ -15,7 +15,7 @@ test-race:
 
 fmt:
 	gofmt -s -w ./*.go logqlmodel/
-	command -v goimports >/dev/null && goimports -w -local github.com/qualithm/logql-syntax ./*.go logqlmodel/ || true
+	command -v goimports >/dev/null && goimports -w -local github.com/qualithm/log-query-syntax ./*.go logqlmodel/ || true
 
 lint:
 	go vet ./...

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/qualithm/logql-syntax/log"
+	"github.com/qualithm/log-query-syntax/log"
 )
 
 const UnsupportedErr = "unsupported range vector aggregation operation: %s"

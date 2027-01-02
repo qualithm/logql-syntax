@@ -7,7 +7,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/qualithm/logql-syntax/internal/constants"
+	"github.com/qualithm/log-query-syntax/internal/constants"
 )
 
 // Test_ConsolidatedMultiVariantExtractor tests that the consolidated extractor

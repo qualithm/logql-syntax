@@ -8,7 +8,7 @@ import (
 	jsoniter "github.com/json-iterator/go"
 	"github.com/prometheus/prometheus/model/labels"
 
-	"github.com/qualithm/logql-syntax/log"
+	"github.com/qualithm/log-query-syntax/log"
 )
 
 type JSONSerializer struct {

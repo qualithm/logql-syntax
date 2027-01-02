@@ -1,8 +1,8 @@
-# LogQL Syntax
+# Log Query Syntax
 
-[![CI](https://github.com/qualithm/logql-syntax/actions/workflows/ci.yaml/badge.svg)](https://github.com/qualithm/logql-syntax/actions/workflows/ci.yaml)
-[![codecov](https://codecov.io/gh/qualithm/logql-syntax/graph/badge.svg)](https://codecov.io/gh/qualithm/logql-syntax)
-[![Go Reference](https://pkg.go.dev/badge/github.com/qualithm/logql-syntax.svg)](https://pkg.go.dev/github.com/qualithm/logql-syntax)
+[![CI](https://github.com/qualithm/log-query-syntax/actions/workflows/ci.yaml/badge.svg)](https://github.com/qualithm/log-query-syntax/actions/workflows/ci.yaml)
+[![codecov](https://codecov.io/gh/qualithm/log-query-syntax/graph/badge.svg)](https://codecov.io/gh/qualithm/log-query-syntax)
+[![Go Reference](https://pkg.go.dev/badge/github.com/qualithm/log-query-syntax.svg)](https://pkg.go.dev/github.com/qualithm/log-query-syntax)
 
 Standalone Go parser and AST for [Grafana Loki](https://github.com/grafana/loki)'s LogQL. Lifts the
 upstream `syntax`, `log`, and `logqlmodel` packages out of `grafana/loki` with their runtime
@@ -11,13 +11,13 @@ dependencies (`dskit`, `etcd`, `jaeger`, the queryrange/push machinery) stripped
 ## Installation
 
 ```bash
-go get github.com/qualithm/logql-syntax
+go get github.com/qualithm/log-query-syntax
 ```
 
 ## Usage
 
 ```go
-import "github.com/qualithm/logql-syntax/syntax"
+import "github.com/qualithm/log-query-syntax/syntax"
 
 expr, err := syntax.ParseExpr(`sum by (job) (rate({app="api"} |= "error" [5m]))`)
 if err != nil {

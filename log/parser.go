@@ -10,10 +10,10 @@ import (
 
 	"github.com/grafana/jsonparser"
 
-	"github.com/qualithm/logql-syntax/log/jsonexpr"
-	"github.com/qualithm/logql-syntax/log/logfmt"
-	"github.com/qualithm/logql-syntax/log/pattern"
-	"github.com/qualithm/logql-syntax/logqlmodel"
+	"github.com/qualithm/log-query-syntax/log/jsonexpr"
+	"github.com/qualithm/log-query-syntax/log/logfmt"
+	"github.com/qualithm/log-query-syntax/log/pattern"
+	"github.com/qualithm/log-query-syntax/logqlmodel"
 
 	"github.com/grafana/regexp"
 	jsoniter "github.com/json-iterator/go"

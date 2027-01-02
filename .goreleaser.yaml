@@ -1,6 +1,6 @@
 version: 2
 
-project_name: logql-syntax
+project_name: log-query-syntax
 
 before:
   hooks:
@@ -43,7 +43,7 @@ changelog:
 release:
   github:
     owner: qualithm
-    name: logql-syntax
+    name: log-query-syntax
   draft: false
   prerelease: auto
   mode: replace
