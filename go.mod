@@ -1,3 +1,4 @@
+// Deprecated: renamed to github.com/qualithm/log-query-syntax.
 module github.com/qualithm/logql-syntax
 
 go 1.26.9
