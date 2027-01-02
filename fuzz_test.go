@@ -3,7 +3,7 @@ package logqlsyntax_test
 import (
 	"testing"
 
-	"github.com/qualithm/logql-syntax/syntax"
+	"github.com/qualithm/log-query-syntax/syntax"
 )
 
 // Seeds span the grammar: selectors, line and label filters, parsers,

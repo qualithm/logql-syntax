@@ -1,7 +1,7 @@
 package log
 
 import (
-	"github.com/qualithm/logql-syntax/logqlmodel"
+	"github.com/qualithm/log-query-syntax/logqlmodel"
 )
 
 type KeepLabels struct {

@@ -5,7 +5,7 @@ import (
 	"testing"
 	"testing/quick"
 
-	"github.com/qualithm/logql-syntax/syntax"
+	"github.com/qualithm/log-query-syntax/syntax"
 )
 
 // Property: syntax.ParseExpr must never panic, regardless of input.

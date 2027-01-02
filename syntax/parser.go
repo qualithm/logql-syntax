@@ -9,8 +9,8 @@ import (
 	"github.com/prometheus/prometheus/model/labels"
 	promql_parser "github.com/prometheus/prometheus/promql/parser"
 
-	"github.com/qualithm/logql-syntax/logqlmodel"
-	"github.com/qualithm/logql-syntax/internal/util"
+	"github.com/qualithm/log-query-syntax/internal/util"
+	"github.com/qualithm/log-query-syntax/logqlmodel"
 )
 
 const (

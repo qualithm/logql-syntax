@@ -1,8 +1,8 @@
 package syntax
 
 import (
-	"github.com/qualithm/logql-syntax/log"
-	"github.com/qualithm/logql-syntax/internal/util/encoding"
+	"github.com/qualithm/log-query-syntax/internal/util/encoding"
+	"github.com/qualithm/log-query-syntax/log"
 )
 
 // Binary encoding of the LineFilter

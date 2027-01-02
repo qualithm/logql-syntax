@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/qualithm/logql-syntax/internal/util"
+	"github.com/qualithm/log-query-syntax/internal/util"
 
 	"github.com/pkg/errors"
 	"github.com/prometheus/common/model"
@@ -17,8 +17,8 @@ import (
 
 	"github.com/grafana/regexp/syntax"
 
-	"github.com/qualithm/logql-syntax/log"
-	"github.com/qualithm/logql-syntax/logqlmodel"
+	"github.com/qualithm/log-query-syntax/log"
+	"github.com/qualithm/log-query-syntax/logqlmodel"
 )
 
 // Type alias for backward compatibility
