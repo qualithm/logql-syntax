@@ -7,7 +7,7 @@ import (
 	"github.com/prometheus/prometheus/model/labels"
 	"github.com/stretchr/testify/require"
 
-	"github.com/qualithm/logql-syntax/log"
+	"github.com/qualithm/log-query-syntax/log"
 )
 
 func TestClone(t *testing.T) {

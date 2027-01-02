@@ -52,7 +52,7 @@ formatters:
   settings:
     goimports:
       local-prefixes:
-        - github.com/qualithm/logql-syntax
+        - github.com/qualithm/log-query-syntax
   exclusions:
     paths:
       - "syntax/"

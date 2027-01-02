@@ -7,7 +7,7 @@ import (
 	"github.com/prometheus/prometheus/model/labels"
 	"github.com/stretchr/testify/require"
 
-	"github.com/qualithm/logql-syntax/internal/constants"
+	"github.com/qualithm/log-query-syntax/internal/constants"
 )
 
 func Test_Extractor(t *testing.T) {

@@ -5,7 +5,7 @@ import (
 
 	"github.com/prometheus/prometheus/model/labels"
 
-	"github.com/qualithm/logql-syntax/internal/constants"
+	"github.com/qualithm/log-query-syntax/internal/constants"
 )
 
 func NewConsolidatedMultiVariantExtractor(commonPipeline Pipeline, variants []SampleExtractor) SampleExtractor {

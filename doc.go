@@ -4,7 +4,7 @@
 //
 // Use sub-packages to parse and walk LogQL expressions:
 //
-//	import "github.com/qualithm/logql-syntax/syntax"
+//	import "github.com/qualithm/log-query-syntax/syntax"
 //
 //	expr, err := syntax.ParseExpr(`sum by (job) (rate({app="api"} |= "error" [5m]))`)
 //	if err != nil {
